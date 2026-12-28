@@ -59,9 +59,11 @@ input[type=text],input[type=search]{width:100%;min-height:54px;font:400 21px var
 .pezzo{min-height:46px;padding:9px 14px;border-radius:10px;background:var(--foglio);border:1.5px solid var(--riga);font-family:var(--serif);font-size:18px}
 .pezzo.fisso{background:var(--blu-velo);border-color:transparent}
 
-.esito{border-radius:14px;padding:16px 18px;margin:18px 0 14px}
+/* l'esito riguarda tutta la domanda: una riga e uno spazio lo staccano dall'ultima opzione */
+#es:not(:empty){margin-top:30px;padding-top:28px;border-top:2px solid var(--riga)}
+.esito{border-radius:14px;padding:16px 18px;margin:0 0 14px}
 .esito.si{background:var(--verde-velo)} .esito.no{background:var(--rosso-velo)}
-.esito b.t{display:block;margin-bottom:4px} .esito.si b.t{color:var(--verde)} .esito.no b.t{color:var(--rosso)}
+.esito b.t{display:block;margin-bottom:8px;font:600 21px/1.25 var(--serif)} .esito.si b.t{color:var(--verde)} .esito.no b.t{color:var(--rosso)}
 .esito p:last-child{margin:0}
 
 .retro{margin:0 0 14px;padding:4px 0 2px 16px;border-left:3px solid var(--blu)}

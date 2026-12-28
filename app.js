@@ -292,7 +292,7 @@ function vRegole() {
   mostra(`<h1>Regole</h1><p class="tenue">Il congiuntivo in breve, da consultare quando serve.</p>
     ${Object.values(REGOLE).map(r => `<details><summary>${r.t}</summary><div>${r.c}</div></details>`).join("")}
     <h2>Tabelle dei verbi</h2>
-    <p class="tenue">${Object.keys(TAVOLE).length} verbi, tutti i tempi, con gli errori più comuni. Puoi cercare anche la forma sbagliata: prova «vadi».</p>
+    <p class="tenue">${Object.keys(TAVOLE).length} verbi, nei tempi principali, con gli errori più comuni. Puoi cercare anche la forma sbagliata: prova «vadi».</p>
     <details><summary>Le desinenze del congiuntivo</summary><div>${DESINENZE}</div></details>
     <details><summary>Quale tempo usare</summary><div>${QUALE_TEMPO}</div></details>
     <details><summary>Essere o avere?</summary><div>${AUSILIARI}</div></details>
@@ -368,10 +368,10 @@ function scelta(testa, corpo, opzioni, giusta, fine) {
       if (ord[x.dataset.i] === giusta) { x.classList.add("si"); x.insertAdjacentHTML("beforeend", "<small>Risposta giusta</small>"); }
       else if (x === b) { x.classList.add("no"); x.insertAdjacentHTML("beforeend", "<small>La tua risposta</small>"); }
     });
-    fine(ok);
+    fine(ok, `<p class="risposta">La risposta giusta: <b>${esc(giusta)}</b></p>`);
   });
 }
-function dScelta(c, testa) { scelta(testa, `${c.i ? `<p class="consegna">${esc(c.i)}</p>` : ""}<p class="quaderno">${conVuoto(c.q)}</p>`, c.o, c.o[0], ok => esito(c, ok, `${perche(c)}`)); }
+function dScelta(c, testa) { scelta(testa, `${c.i ? `<p class="consegna">${esc(c.i)}</p>` : ""}<p class="quaderno">${conVuoto(c.q)}</p>`, c.o, c.o[0], (ok, r) => esito(c, ok, r + perche(c))); }
 
 /* Le parole si incontrano da tre lati, a ogni ripasso riuscito il successivo:
    uso in contesto tra termini vicini, idea d'origine, parola da ricordare e scrivere. */
@@ -379,7 +379,7 @@ function dParola(c, testa) {
   const p = c.p, k = SCHEDE[p.id], modo = (S.carte[c.id]?.ok || 0) % 3;
   const nota = `<p><b>${esc(maiusc(p.p))}</b>: ${esc(p.d)}.</p>`;
   const vicine = mescola(PAROLE.filter(x => x.c === p.c && x.id !== p.id && !(modo === 1 && /^un'origine/.test(SCHEDE[x.id].r) && /^un'origine/.test(k.r)))).slice(0, 3);
-  if (modo === 0) scelta(testa, `<p class="consegna">Quale parola è la più precisa?</p><p class="quaderno">${conVuoto(k.f[0])}</p>`, k.f[1], k.f[1][0], ok => esito(c, ok, `<p>${esc(k.f[2])}</p>${nota}`));
+  if (modo === 0) scelta(testa, `<p class="consegna">Quale parola è la più precisa?</p><p class="quaderno">${conVuoto(k.f[0])}</p>`, k.f[1], k.f[1][0], (ok, r) => esito(c, ok, `${r}<p>${esc(k.f[2])}</p>${nota}`));
   else if (modo === 2) dRicorda(c, testa, nota);
   else scelta(testa, `<p class="consegna">${modo === 1 ? "Quale parola nasce da questa idea?" : "Quale parola corrisponde?"}</p><p class="quaderno">${esc(maiusc(modo === 1 ? k.r : p.d))}</p>`, [p, ...vicine].map(x => x.p), p.p, ok => esito(c, ok, nota));
 }
@@ -446,7 +446,7 @@ function esito(c, ok, corpo) {
   const ultima = q.i === q.coda.length - 1, r = REGOLE[c.r], k = RETROSCENA[c.id], vd = VIDEO.get(videoDi(c));
   // la risposta è già registrata: se l'app si chiude ora, si riparte dalla prossima
   if (ultima) chiudi(q); else { q.i++; salva(); }
-  $("#es").innerHTML = `<div class="esito ${ok ? "si" : "no"}" role="status"><b class="t">${ok ? "Giusto" : c.t === "ty" || c.t === "or" ? "Non è la forma attesa" : "Risposta sbagliata"}</b>${corpo}</div>
+  $("#es").innerHTML = `<div class="esito ${ok ? "si" : "no"}" role="status"><b class="t">${ok ? "Hai risposto bene" : c.t === "ty" || c.t === "or" ? "Non è la forma attesa" : "Risposta sbagliata"}</b>${corpo}</div>
     <button class="secondo segno" id="segno"></button>
     ${k ? `<div class="retro"><b>Il retroscena</b><p>${esc(k.t)}</p>${vd ? "" : post(k.v)}</div>` : ""}
     ${!vd ? "" : c.m === "video" ? `<div class="foglio">${lezione(vd.v)}</div>` : `<details><summary>La lezione: ${esc(vd.t)}</summary><div>${riassunto(vd)}${coppie(vd.v)}${oltre(vd.v)}${voceProf(vd)}${post(vd.v)}</div></details>`}

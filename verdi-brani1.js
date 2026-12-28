@@ -160,7 +160,7 @@ dimmi tu ove l'hanno nascosta?...
 Miei Signori... perdono, pietate...
 al vegliardo la figlia ridate...
 il ridarla a voi nulla ora costa,
-tutto al mondo è tal figlia per me.`,"Cortigiani maledetti, a che prezzo avete venduto mia figlia? Per denaro fate tutto, ma lei non ha prezzo. Ridatemela, o questa mano, anche disarmata, vi farà sanguinare: un padre che difende l'onore dei figli non teme nulla. Aprite, assassini! Siete tutti contro di me. Va bene, piango. Marullo, tu che hai l'animo gentile, dimmi dov'è. Signori, perdono, pietà: ridate la figlia a un vecchio. A voi non costa nulla, per me è tutto.","È un crollo in tre gradini: insulto, preghiera a uno solo, supplica a tutti. Con la prima frase si sente solo la rabbia. «Fora» è un antico condizionale, «sarebbe». «Impagabile» qui ha il senso letterale: che nessuno può pagare. «Cruenta» viene dal latino cruor, il sangue versato. Per la prima volta il buffone parla senza maschera, e nessuno ride."],
+tutto al mondo è tal figlia per me.`,"Cortigiani maledetti, a che prezzo avete venduto mia figlia? Per denaro fate tutto, ma lei non ha prezzo. Ridatemela, o questa mano, anche disarmata, vi farà sanguinare: un padre che difende l'onore dei figli non teme nulla. Aprite, assassini! Siete tutti contro di me. Va bene, piango. Marullo, tu che hai l'animo gentile, dimmi dov'è. Signori, perdono, pietà: ridate la figlia a un vecchio. A voi non costa nulla, per me è tutto.","È un crollo in tre gradini: insulto, preghiera a uno solo, supplica a tutti. Con la prima frase si sente solo la rabbia. «Fora» è un antico condizionale, «sarebbe». «Impagabile» qui ha il senso letterale: che nessuno può pagare. «Cruenta» viene dal latino cruor, il sangue versato. Per la prima volta il buffone si toglie la maschera davanti ai cortigiani, e nessuno ride."],
 [[3],"Aria",`Gualtier Maldé!... nome di lui sì amato,
 ti scolpisci nel core innamorato!
 Caro nome che il mio cor
@@ -224,7 +224,7 @@ che s'offuschi il suo candor.
 Tu dei venti dal furore
 ch'altri fiori hanno piegato
 lo difendi, e immacolato
-lo ridona al genitor.`,"Gilda: quanto affetto, padre, ma non temete. In cielo un angelo ci protegge: la preghiera di mia madre allontana le disgrazie, e il fiore che vi è caro non sarà mai strappato né spezzato. Rigoletto, alla custode: veglia su questo fiore che ti ho affidato puro; difendilo dai venti che ne hanno piegati altri e ridammelo intatto.","«Stoglie» è «distoglie», «priego» è «preghiera», «non fia» è «non sarà». «Disvelto» è il participio di «svellere», strappare: ha la stessa radice di «divelto». «Non sia mai che s'offuschi» è vivo ancora oggi: «non sia mai che» vuole il congiuntivo. E mentre lui raccomanda, il Duca è già nel cortile, nascosto."]
+lo ridona al genitor.`,"Gilda: quanto affetto, padre, ma non temete. In cielo un angelo ci protegge: la preghiera di mia madre allontana le disgrazie, e il fiore che vi è caro non sarà mai strappato né spezzato. Rigoletto, alla custode: veglia su questo fiore che ti ho affidato puro; difendilo dai venti che ne hanno piegati altri e ridammelo intatto.","«Stoglie» è «distoglie», «priego» è «preghiera», «non fia» è «non sarà». «Disvelto» è il participio di «disvellere», strappare: è parente stretto di «divelto», da «divellere». «Non sia mai che s'offuschi» è vivo ancora oggi: «non sia mai che» vuole il congiuntivo. E mentre lui raccomanda, il Duca è già nel cortile, nascosto."]
 ],
 "Il trovatore":[
 [[0],"Cabaletta",`Di quella pira l'orrendo foco

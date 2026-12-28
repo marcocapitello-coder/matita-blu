@@ -14,7 +14,7 @@ O scettro, alfin sei mio!
 Ogni mortal desio
 tace e s'acqueta in te!...
 Cadrà fra poco esanime
-chi fu predetto re.`,"La luce si affievolisce, si spegne il sole che corre eterno nei cieli. Notte desiderata, copri con cura la mano che colpirà. Un altro delitto? È necessario: l'opera va compiuta. Ai morti non importa regnare: a loro bastano un requiem e l'eternità. Che piacere, il trono! Scettro, finalmente sei mio: in te si placa ogni desiderio. Tra poco cadrà senza vita chi fu predetto re.","«Il faro» è il sole. «Non cale» vuol dire «non importa»: il verbo «calere» sopravvive in «mettere in non cale». «Soglio» è il trono, non il pesce né la soglia. «Veli» è congiuntivo, una preghiera rovesciata: si chiede alla notte di nascondere, non di illuminare. La svolta è in «è necessario»: chi comincia a chiamare necessario un delitto ne farà altri."],
+chi fu predetto re.`,"La luce si affievolisce, si spegne il sole che corre eterno nei cieli. Notte desiderata, copri con cura la mano che colpirà. Un altro delitto? È necessario: l'opera va compiuta. Ai morti non importa regnare: a loro bastano un requiem e l'eternità. Che piacere, il trono! Scettro, finalmente sei mio: in te si placa ogni desiderio. Tra poco cadrà senza vita chi fu predetto re.","«Il faro» è il sole. «Non cale» vuol dire «non importa»: il verbo «calere» sopravvive in «mettere in non cale». «Soglio» qui è il trono, non la soglia di casa. «Veli» è congiuntivo, una preghiera rovesciata: si chiede alla notte di nascondere, non di illuminare. La svolta è in «è necessario»: chi comincia a chiamare necessario un delitto ne farà altri."],
 [[2],"Scena del sonnambulismo, inizio",`Una macchia... è qui tutt'ora!
 Via, ti dico, o maledetta!...
 Una... due... gli è questa l'ora!...
@@ -27,7 +27,7 @@ tanto sangue immaginar?...
 Di sangue umano
 sa qui sempre! Arabia intera
 rimondar sì piccol mano
-co' suoi balsami non può.`,"C'è ancora una macchia: via, maledetta! Una, due: è l'ora. Tremi, non osi entrare? Un guerriero così vigliacco, vergogna, sbrigati! Chi poteva immaginare tanto sangue in quel vecchio? Qui c'è sempre odore di sangue umano: tutti i profumi d'Arabia non possono pulire questa mano così piccola.","Lady Macbeth dorme e rivive la notte del delitto: parla a sé stessa, al marito, all'orologio, e i pezzi non sono in ordine. «Rimondare» è ripulire a fondo; da «mondo», pulito, il contrario di «immondo». «Vegliardo» è il vecchio degno di rispetto: è il re che ha fatto uccidere. In Shakespeare la battuta sui profumi d'Arabia è quasi identica."],
+co' suoi balsami non può.`,"C'è ancora una macchia: via, maledetta! Una, due: è l'ora. Tremi, non osi entrare? Un guerriero così vigliacco, vergogna, sbrigati! Chi poteva immaginare tanto sangue in quel vecchio? Qui c'è sempre odore di sangue umano: tutti i profumi d'Arabia non possono pulire questa mano così piccola.","Lady Macbeth dorme e rivive la notte del delitto: parla a sé stessa, al marito, all'orologio, e i pezzi non sono in ordine. «Rimondare» è ripulire a fondo; da «mondo», pulito, il contrario di «immondo». «Vegliardo» è il vecchio degno di rispetto: è il re che ha spinto il marito a uccidere. In Shakespeare la battuta sui profumi d'Arabia è quasi identica."],
 [[3],"Coro",`Patria oppressa! il dolce nome,
 no, di madre, aver non puoi,
 or che tutta a' figli tuoi
@@ -391,7 +391,7 @@ con le loro armonie cantino il nostro amor.
 Addio, bei sogni d'ôr, illusion perduta!
 Il nodo si spezzò, la luce è fatta muta!
 Addio, verd'anni, ancor! cedendo al duol crudel,
-il core ha un sol desir: la pace dell'avel!`,"Tu, Carlo V, che hai conosciuto la vanità del mondo e ora riposi, se in cielo si piange ancora, piangi per me e porta le mie lacrime a Dio. Carlo sta per venire: parta e dimentichi, segua il suo destino e la gloria. La mia vita è già a sera. Francia, Fontainebleau, il mio pensiero vola a voi: là Dio ascoltò un giuramento d'amore eterno, e quell'eternità durò un giorno. Giardini di Spagna, se Carlo passerà ancora di qui, cantate il nostro amore. Addio, sogni e giovinezza: il mio cuore vuole solo la pace della tomba.","«Che parta e scordi», «ei segua», «che... cantino»: Elisabetta dispone di tutti con i congiuntivi, tranne che di sé. «Vanni» sono le ali. Il verso da ricordare è «quest'eternità un giorno sol durò»: un paradosso in sei parole. «Luce muta» è una sinestesia, un senso al posto di un altro; Dante chiama la selva «loco d'ogne luce muto». Lei parla a una tomba perché nessun vivo può ascoltarla."],
+il core ha un sol desir: la pace dell'avel!`,"Tu, Carlo V, che hai conosciuto la vanità del mondo e ora riposi, se in cielo si piange ancora, piangi per me e porta le mie lacrime a Dio. Carlo sta per venire: parta e dimentichi, segua il suo destino e la gloria. La mia vita è già a sera. Francia, Fontainebleau, il mio pensiero vola a voi: là Dio ascoltò un giuramento d'amore eterno, e quell'eternità durò un giorno. Giardini di Spagna, se Carlo passerà ancora di qui, cantate il nostro amore. Addio, sogni e giovinezza: il mio cuore vuole solo la pace della tomba.","«Che parta e scordi», «ei segua», «che... cantino»: Elisabetta dispone di tutti con i congiuntivi, tranne che di sé. «Vanni» sono le ali. Il verso da ricordare è «quest'eternità un giorno sol durò»: un paradosso in sei parole. «Luce muta» è una sinestesia, un senso al posto di un altro; Dante, nel canto di Paolo e Francesca, chiama il cerchio dei lussuriosi «loco d'ogne luce muto». Lei parla a una tomba perché nessun vivo può ascoltarla."],
 [[6],"Dall'aria",`Io morrò, ma lieto in core,
 ché potei così serbar
 alla Spagna un salvatore!
@@ -511,7 +511,7 @@ figlio, vicino a te!
 L'odio invano a me lo toglie,
 vincerà quel fero cor,
 nel fulgor di queste soglie
-col paterno, immenso amor.`,"In mezzo alle ricchezze e agli onori, nel mio cuore c'era un vuoto immenso. Ma ora mi si apre un futuro felice, se mi sarà concesso di vivere vicino a te, figlio. L'odio cerca invano di togliermelo: il mio immenso amore di padre vincerà quel cuore fiero.","«Fia» è «sarà». «Fero» è fiero, selvaggio. Il tiranno di Sicilia, visto da dentro, è un uomo solo. Ma nota l'ultima parola prima dell'amore: «fulgor». Crede ancora di poter conquistare un figlio con lo sfarzo."],
+col paterno, immenso amor.`,"In mezzo alle ricchezze e agli onori, nel mio cuore c'era un vuoto immenso. Ma ora mi si apre un futuro felice, se mi sarà concesso di vivere vicino a te, figlio. L'odio cerca invano di togliermelo: il mio immenso amore di padre vincerà quel cuore fiero.","«Fia» è «sarà». «Fero» è fiero, selvaggio. Il tiranno di Sicilia, visto da dentro, è un uomo solo. Ma nota che cosa mette prima dell'amore: il «fulgor» del palazzo. Crede ancora di poter conquistare un figlio con lo sfarzo."],
 [[2],"Bolero",`Mercé, dilette amiche,
 di quei leggiadri fior;
 il caro dono è immagine
@@ -721,7 +721,7 @@ pensa pria che tutto scenda,
 più feroce, più tremenda
 d'una folgore su te.
 No, de' Silva il disonore
-non vorrà d'Iberia un re.`,"Vedremo, vecchio temerario, se potrai resistermi e sfidare tranquillo la vendetta del tuo re. Ruggisce già sulla tua testa: pensaci prima che ti cada addosso, più feroce di un fulmine. No: un re di Spagna non vorrà il disonore dei Silva.","«Pria che tutto scenda»: «prima che» vuole sempre il congiuntivo, nell'Ottocento come oggi. La minaccia finisce con una mano tesa: Carlo offre a Silva una via d'uscita, e Silva, per rispettare l'ospite che nasconde, la rifiuta. I due si misurano sull'onore, e per una volta è il vecchio a fare più bella figura."],
+non vorrà d'Iberia un re.`,"Vedremo, vecchio temerario, se potrai resistermi e sfidare tranquillo la vendetta del tuo re. Ruggisce già sulla tua testa: pensaci prima che ti cada addosso, più feroce di un fulmine. No: un re di Spagna non vorrà il disonore dei Silva.","«Pria che tutto scenda»: «prima che» vuole il congiuntivo, nell'Ottocento come oggi. La minaccia finisce con una mano tesa: Carlo offre a Silva una via d'uscita, e Silva, per rispettare l'ospite che nasconde, la rifiuta. I due si misurano sull'onore, e per una volta è il vecchio a fare più bella figura."],
 [[6],"Dal terzetto finale",`Solingo, errante, misero,
 fin da' prim'anni miei,
 d'affanni amaro un calice,

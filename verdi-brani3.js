@@ -9,7 +9,7 @@ sul trono d'occidente;
 tutto sarà disperso
 quand'io mi unisca a te...
 Avrai tu l'universo,
-resti l'Italia a me.`,"L'imperatore d'Oriente è vecchio e tremante; su quello d'Occidente siede un ragazzo incapace di combattere. Se mi unisco a te, tutto crollerà. Tu avrai il mondo, a me resti l'Italia.","Il motto famoso, sentito da solo, è patriottico; letto dopo i primi sei versi è un tradimento: un generale romano propone ad Attila di spartirsi l'impero. «Quand'io mi unisca» ha il congiuntivo perché vale «qualora mi unisca». «Imbelle» è chi non è adatto alla guerra. Attila, il barbaro, rifiuta: disprezza chi tradisce."],
+resti l'Italia a me.`,"L'imperatore d'Oriente è vecchio e tremante; sul trono d'Occidente siede un ragazzo incapace di combattere. Se mi unisco a te, tutto crollerà. Tu avrai il mondo, a me resti l'Italia.","Il motto famoso, sentito da solo, è patriottico; letto dopo i primi sei versi è un tradimento: un generale romano propone ad Attila di spartirsi l'impero. «Quand'io mi unisca» ha il congiuntivo perché vale «qualora mi unisca». «Imbelle» è chi non è adatto alla guerra. Attila, il barbaro, rifiuta: disprezza chi tradisce."],
 [[1],"Cabaletta",`Cara patria, già madre e reina
 di possenti magnanimi figli,
 or macerie, deserto, ruina,
@@ -248,7 +248,7 @@ la luce a me rapita;
 ma un soffio in petto, un alito
 mi rimanea di vita...
 Sì, vivo ancora, o perfido;
-paventa il mio furor!`,"Un Inca, che cosa orribile, fu consegnato per suo ordine a dei carnefici! E i barbari saremmo noi! In quella tortura mi sembrò di perdere la luce, ma mi restava in petto un soffio di vita. Sì, vivo ancora, malvagio: abbi paura della mia furia!","La battuta ha tutta la sua forza dopo il racconto della tortura: la civiltà si misura da ciò che fa, non da come si chiama. La fonte è una tragedia di Voltaire, e si sente. «Paventa» è «temi», da cui «spaventare»."],
+paventa il mio furor!`,"Un Inca, che cosa orribile, fu consegnato per suo ordine a dei carnefici! E i barbari saremmo noi! In quella tortura mi sembrò di perdere la luce, ma mi restava in petto un soffio di vita. Sì, vivo ancora, malvagio: abbi paura della mia furia!","La battuta ha tutta la sua forza dopo il racconto della tortura: la civiltà si misura da ciò che fa, non da come si chiama. La fonte è una tragedia di Voltaire, e si sente. «Paventa» è «temi»: ha la stessa radice di «spaventare»."],
 [[1],"Cavatina",`Da Gusman, su fragil barca,
 io fuggia, dell'onde in grembo...
 ma terribil surse il nembo,
@@ -281,7 +281,7 @@ me la contrasta un'ombra.
 Chi vivo debellai
 forza è ch'io tema estinto...
 Mille battaglie ho vinto,
-vincer non posso un cor!`,"Il ricordo eterno di un amore folle le riempie la mente! Dal regno dei morti un'ombra me la contende. Sono costretto a temere da morto chi ho sconfitto da vivo. Ho vinto mille battaglie e non riesco a vincere un cuore!","«Forza è ch'io tema»: «è forza che», cioè «è necessario che», vuole il congiuntivo. «Debellare» viene dal latino bellum: abbattere con la guerra, oggi si dice delle malattie. I due versi finali sono la vera sentenza, e mancavano: il conquistatore del Perù scopre l'unico territorio che non si conquista. E il rivale, per giunta, non è morto."],
+vincer non posso un cor!`,"Il ricordo eterno di un amore folle le riempie la mente! Dal regno dei morti un'ombra me la contende. Sono costretto a temere da morto chi ho sconfitto da vivo. Ho vinto mille battaglie e non riesco a vincere un cuore!","«Forza è ch'io tema»: «è forza che», cioè «è necessario che», vuole il congiuntivo. «Debellare» viene dal latino bellum: abbattere con la guerra, oggi si dice delle malattie. I due versi finali sono la vera sentenza: il conquistatore del Perù scopre l'unico territorio che non si conquista. E il rivale, per giunta, non è morto."],
 [[4],"Aria",`Irne lungi ancor dovrei
 carco d'onta e fuggitivo?
 Separarmi da colei
